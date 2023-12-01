@@ -40,8 +40,9 @@ Manatal یک راه حل نرم افزاری استخدام است که برای
 ![1126](https://github.com/09170410566/3rdGroupRepository/assets/75211858/9e91dbab-61d1-4b4f-bb7d-9bc8b0992eea)
 
 <div dir="rtl"> اسکرین شات‌های دوم (۱۱/۲۹) </div>
-![1129-1](https://github.com/09170410566/3rdGroupRepository/assets/75211858/d43ee26b-039a-49f7-adbf-e8446651d91d)
-![1129-2](https://github.com/09170410566/3rdGroupRepository/assets/75211858/0494ce4a-ce66-453f-8c1c-c15c3d850dbe)
+![1129-1](https://github.com/09170410566/3rdGroupRepository/assets/75211858/d45fbf60-15f9-4d48-a399-1f677312eb78)
+![1129-2](https://github.com/09170410566/3rdGroupRepository/assets/75211858/fa643e34-05c9-4551-9253-8cbb2ef661da)
+
 
 <div dir="rtl"> اسکرین شات سوم (۱۲/۰۱) </div>
 
