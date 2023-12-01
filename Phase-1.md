@@ -49,3 +49,7 @@ Manatal یک راه حل نرم افزاری استخدام است که برای
 ![1201](https://github.com/09170410566/3rdGroupRepository/assets/75211858/af8072dc-bab6-43bc-93ec-d7513318f2b6)
 
 
+![1129-1](https://github.com/09170410566/3rdGroupRepository/assets/75211858/5d626b1d-966d-41e5-9c9c-b72b9102b6d5)
+![1129-2](https://github.com/09170410566/3rdGroupRepository/assets/75211858/acf51ab7-acd5-47c2-897b-8c971c6b6c63)
+![1201](https://github.com/09170410566/3rdGroupRepository/assets/75211858/f3f85a9e-1ef9-485b-9a8d-c0d3b5faa30f)
+![1126](https://github.com/09170410566/3rdGroupRepository/assets/75211858/c13bb3cb-cf37-47a5-a6cc-7ef1ef7d351b)
