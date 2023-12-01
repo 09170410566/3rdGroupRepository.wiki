@@ -35,5 +35,13 @@ Manatal یک راه حل نرم افزاری استخدام است که برای
 
 
 [ویدیو بررسی سامانه کندو](https://drive.google.com/file/d/1a3U_kmejuZAccIy0Q83bkhMzo_WhBAZL/view?usp=sharing)
+<div dir="rtl"> اسکرین‌ شات اول (۱۱/۲۶) </div>
+![1126](https://github.com/09170410566/3rdGroupRepository/assets/75211858/dc2ae299-75df-4e99-bef3-4a61c18f0ebc)
+<div dir="rtl"> اسکرین شات‌های دوم (۱۱/۲۹) </div>
+![1129-1](https://github.com/09170410566/3rdGroupRepository/assets/75211858/4eecfb18-3c48-409c-8233-4d9d129bfe5b)
+![1129-2](https://github.com/09170410566/3rdGroupRepository/assets/75211858/e9c77547-9c9f-4189-b808-afbad7b2ce7d)
+<div dir="rtl"> اسکرین شات سوم (۱۲/۰۱) </div>
+![1201](https://github.com/09170410566/3rdGroupRepository/assets/75211858/72ee10d1-456f-4d8e-8e3a-0a6ee530078a)
+
 
  </div>
