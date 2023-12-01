@@ -37,11 +37,14 @@ Manatal یک راه حل نرم افزاری استخدام است که برای
 [ویدیو بررسی سامانه کندو](https://drive.google.com/file/d/1a3U_kmejuZAccIy0Q83bkhMzo_WhBAZL/view?usp=sharing)
 
 <div dir="rtl"> اسکرین‌ شات اول (۱۱/۲۶) </div>
-![1126](https://github.com/09170410566/3rdGroupRepository/assets/75211858/53fbe7e9-3749-4f70-bddd-944004a488fc)
+![1126](https://github.com/09170410566/3rdGroupRepository/assets/75211858/9e91dbab-61d1-4b4f-bb7d-9bc8b0992eea)
+
 <div dir="rtl"> اسکرین شات‌های دوم (۱۱/۲۹) </div>
-![1129-1](https://github.com/09170410566/3rdGroupRepository/assets/75211858/4eecfb18-3c48-409c-8233-4d9d129bfe5b)
-![1129-2](https://github.com/09170410566/3rdGroupRepository/assets/75211858/e9c77547-9c9f-4189-b808-afbad7b2ce7d)
+![1129-1](https://github.com/09170410566/3rdGroupRepository/assets/75211858/d43ee26b-039a-49f7-adbf-e8446651d91d)
+![1129-2](https://github.com/09170410566/3rdGroupRepository/assets/75211858/0494ce4a-ce66-453f-8c1c-c15c3d850dbe)
+
 <div dir="rtl"> اسکرین شات سوم (۱۲/۰۱) </div>
-![1201](https://github.com/09170410566/3rdGroupRepository/assets/75211858/dd2c3ea4-cc77-4338-8c0d-4c89b60aa6d3)
+
+![1201](https://github.com/09170410566/3rdGroupRepository/assets/75211858/af8072dc-bab6-43bc-93ec-d7513318f2b6)
 
 
