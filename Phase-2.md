@@ -68,6 +68,8 @@
 </div>
 <div dir="rtl">
 نمودار فعالیت:
-![Untitled (6)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/392e83f1-62c3-46a9-bb98-9f8158ea2deb)
+
+![Untitled (7)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/41a42cb4-fef0-4726-a48b-bd759dcf3788)
+
 
 </div>
