@@ -36,7 +36,7 @@
 <div dir="rtl">
 نمودار فعالیت رد کارجو: </div>
 
-![UML Activity Diagram Example_ Article Submission (6)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/b256d18e-2b88-4d31-96c5-58a6f0b746b9)
+![UML Activity Diagram Example_ Article Submission (7)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/d32da149-14eb-48fb-a1df-c4d884edd492)
 
 <div dir="rtl">
 نمودار مورد کاربرد رد کارجو: </div>
@@ -51,7 +51,7 @@
 <div dir="rtl">
 نمودار فعالیت بررسی روند افزودن شغل و جذب نیرو: </div>
 
-![Relationships between Activities and Business Entities](https://github.com/09170410566/3rdGroupRepository/assets/75211858/dc1e87d4-30d1-4bc4-851f-2cb094ba3ad8)
+![Relationships between Activities and Business Entities (1)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/9610941b-7121-473a-a336-aee88cad2f50)
 
 <div dir="rtl">
 نمودار مورد کاربرد بررسی روند افزودن شغل و جذب نیرو: </div>
