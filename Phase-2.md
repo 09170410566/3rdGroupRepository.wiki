@@ -55,6 +55,8 @@
 <div dir="rtl">**امتیازی
 ورود به سازمان:
 نمودار مورد فعالیت:
-![Untitled (4)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/974de409-1412-47b5-984d-8380121f6ef4)
+
+![Untitled (4)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/7f1387ae-1445-4552-9590-1622792b0b5d)
+
 
 </div>
