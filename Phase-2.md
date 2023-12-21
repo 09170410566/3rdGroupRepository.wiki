@@ -81,7 +81,8 @@
 </div>
 <div dir="rtl">
 نمودار کلاس:
-![Untitled (8)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/b9efd43f-54a0-435f-8580-aa52626ba991)
+
+![Untitled (8)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/c6b5bff8-8c27-4dd5-b04b-720ea1177117)
 
 
 </div>
