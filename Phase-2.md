@@ -60,9 +60,14 @@
 
 <div dir="rtl">**امتیازی
 ورود به سازمان:
-نمودار مورد فعالیت:
+نمودار مورد کاربرد:
 
-![Untitled (4)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/7f1387ae-1445-4552-9590-1622792b0b5d)
 
+![Untitled (7)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/979afeb9-a624-4891-ae7f-f6fffcfa1f6f)
+
+</div>
+<div dir="rtl">
+نمودار فعالیت:
+![Untitled (6)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/392e83f1-62c3-46a9-bb98-9f8158ea2deb)
 
 </div>
