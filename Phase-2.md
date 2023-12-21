@@ -47,3 +47,8 @@
 نمودار کلاس رد کارجو: </div>
 
 ![ATM System Class Diagrams](https://github.com/09170410566/3rdGroupRepository/assets/75211858/02b3c727-bb20-4107-bfc4-ed6522cfb9fb)
+
+<div dir="rtl">
+نمودار فعالیت بررسی روند افزودن شغل و جذب نیرو: </div>
+
+![Relationships between Activities and Business Entities](https://github.com/09170410566/3rdGroupRepository/assets/75211858/dc1e87d4-30d1-4bc4-851f-2cb094ba3ad8)
