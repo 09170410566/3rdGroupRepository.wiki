@@ -58,6 +58,11 @@
 
 ![Online ticket booking system ](https://github.com/09170410566/3rdGroupRepository/assets/75211858/e6276087-b18b-482e-9e82-83cdff98011c)
 
+<div dir="rtl">
+نمودار کلاس بررسی روند افزودن شغل و جذب نیرو: </div>
+
+![ATM System Class Diagrams (1)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/14509246-1ebb-489e-b115-dbe336a2c5db)
+
 <div dir="rtl">**امتیازی
 ورود به سازمان:
 نمودار مورد کاربرد:
