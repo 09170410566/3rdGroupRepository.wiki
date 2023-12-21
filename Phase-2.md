@@ -52,6 +52,12 @@
 نمودار فعالیت بررسی روند افزودن شغل و جذب نیرو: </div>
 
 ![Relationships between Activities and Business Entities](https://github.com/09170410566/3rdGroupRepository/assets/75211858/dc1e87d4-30d1-4bc4-851f-2cb094ba3ad8)
+
+<div dir="rtl">
+نمودار مورد کاربرد بررسی روند افزودن شغل و جذب نیرو: </div>
+
+![Online ticket booking system ](https://github.com/09170410566/3rdGroupRepository/assets/75211858/e6276087-b18b-482e-9e82-83cdff98011c)
+
 <div dir="rtl">**امتیازی
 ورود به سازمان:
 نمودار مورد فعالیت:
