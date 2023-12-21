@@ -79,3 +79,9 @@
 
 
 </div>
+<div dir="rtl">
+نمودار کلاس:
+![Untitled (8)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/b9efd43f-54a0-435f-8580-aa52626ba991)
+
+
+</div>
