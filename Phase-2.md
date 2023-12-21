@@ -15,16 +15,32 @@
 ![Class-jazb](https://github.com/09170410566/3rdGroupRepository/assets/150570468/b0c0c3cd-cc0a-4408-8057-57c19a787621)
 
 <div dir="rtl">
-نمودار مورد کاربرد استخدام کارجو:
-</div>
+نمودار مورد کاربرد استخدام کارجو:</div>
+
 ![UseCase3](https://github.com/09170410566/3rdGroupRepository/assets/150570468/52de105e-b7f0-41ef-9c10-09a578ff1cf4)
+
 <div dir="rtl">
-نمودار فعالیت استخدام کارجو:
-</div>
+نمودار فعالیت استخدام کارجو: </div>
+
 ![Untitled (3)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/832c6c3d-7c72-4bdd-ad73-16b169181d96)
+
 <div dir="rtl">
 نمودار کلاس استخدام کارجو:رزومه های تایید شده از رزومه های آپلود شده استخراج شده اند و رزومه های آپلود شده والد آنها در نظر گرفته شده است .کارشماس منابع انسانی از رزومه های آپلود شده استفاده میکند و رومههای 
- ا برای ست کردن تایم مصاحبه استفاده می‌کند.کلاس مصاجبه نیز تمام ویژگی های مصاحبه کننده و کارجو را  ارا است به همین جهت فرزند آنها در نظر گرفته شده.تایید شده را میسازد و آنها
-</div>
+ ا برای ست کردن تایم مصاحبه استفاده می‌کند.کلاس مصاجبه نیز تمام ویژگی های مصاحبه کننده و کارجو را  ارا است به همین جهت فرزند آنها در نظر گرفته شده.تایید شده را میسازد و آنها</div>
+
 ![Class-estekhdam](https://github.com/09170410566/3rdGroupRepository/assets/150570468/a41514b5-27cf-409a-98f4-bf2f6aa7cbca)
 
+<div dir="rtl">
+نمودار فعالیت رد کارجو: </div>
+
+![UML Activity Diagram Example_ Article Submission (6)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/b256d18e-2b88-4d31-96c5-58a6f0b746b9)
+
+<div dir="rtl">
+نمودار مورد کاربرد رد کارجو: </div>
+
+![Library Management System ](https://github.com/09170410566/3rdGroupRepository/assets/75211858/afc15bad-fae7-43f0-bcc8-e8f0dc259220)
+
+<div dir="rtl">
+نمودار کلاس رد کارجو: </div>
+
+![ATM System Class Diagrams](https://github.com/09170410566/3rdGroupRepository/assets/75211858/02b3c727-bb20-4107-bfc4-ed6522cfb9fb)
