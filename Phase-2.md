@@ -22,7 +22,7 @@
 
 <div dir="rtl">
 نمودار فعالیت استخدام کارجو: </div>
-![faaliat estekhdam](https://github.com/09170410566/3rdGroupRepository/assets/150570468/9b2e6fb6-b916-4849-a55e-7e37a98fa3dd)
+![faaliat estekhdam](https://github.com/09170410566/3rdGroupRepository/assets/150570468/b022a205-d5c3-4bd3-81a7-686f130e1d71)
 
 
 
