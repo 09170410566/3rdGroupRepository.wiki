@@ -91,6 +91,7 @@
 
 
 </div>
+
 ![Untitled (7)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/8186c7cb-9de7-4efb-a1fa-a53180cbfb02)
 
 
@@ -100,10 +101,12 @@
 
 </div>
 
+![Untitled (6)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/d2a47b51-b7fa-43d0-9c0a-6ec56e633028)
+
 
 <div dir="rtl">
 نمودار کلاس:
-![Untitled (6)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/d2a47b51-b7fa-43d0-9c0a-6ec56e633028)
+
 
 
 
