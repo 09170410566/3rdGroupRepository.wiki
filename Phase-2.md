@@ -6,7 +6,9 @@
 <div dir="rtl">
  نمودار فعالیت درخواست جذب نیرو: </div> 
 
-![Untitled (2)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/03d842f0-eed4-4ad8-a536-aa30973f1dfb)
+![faaliat](https://github.com/09170410566/3rdGroupRepository/assets/150570468/7be39aaf-6bee-4ee7-a463-865438f715da)
+
+
 
 
 <div dir="rtl">
@@ -23,7 +25,8 @@
 <div dir="rtl">
 نمودار فعالیت استخدام کارجو: </div>
 
-![faaliat estekhdam](https://github.com/09170410566/3rdGroupRepository/assets/150570468/222bd19b-a0cc-4c0d-ba68-bdf843da53b6)
+
+![faalia](https://github.com/09170410566/3rdGroupRepository/assets/150570468/2f744953-c36a-45e7-83e1-d774d04ff0c6)
 
 
 
