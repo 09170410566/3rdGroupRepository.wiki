@@ -54,7 +54,7 @@
 <div dir="rtl">
 نمودار فعالیت رد کارجو: </div>
 
-![UML Activity Diagram Example_ Article Submission (7)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/d32da149-14eb-48fb-a1df-c4d884edd492)
+![UML Activity Diagram Example_ Article Submission (9)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/25a683b7-572f-4eac-8228-f6f71f7249d7)
 
 <div dir="rtl">
 نمودار مورد کاربرد رد کارجو: </div>
@@ -79,7 +79,7 @@
 <div dir="rtl">
 نمودار کلاس بررسی روند افزودن شغل و جذب نیرو: </div>
 
-![ATM System Class Diagrams (1)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/14509246-1ebb-489e-b115-dbe336a2c5db)
+![ATM System Class Diagrams (2)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/fd56ce3d-ee25-48c7-b438-aecd796df73f)
 
 <div dir="rtl">**امتیازی
 ورود به سازمان:
