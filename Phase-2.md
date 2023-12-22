@@ -91,21 +91,19 @@
 
 
 </div>
+![Untitled (7)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/8186c7cb-9de7-4efb-a1fa-a53180cbfb02)
 
-![Untitled (7)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/979afeb9-a624-4891-ae7f-f6fffcfa1f6f)
 
 <div dir="rtl">
 نمودار فعالیت:
 
 
-
-
 </div>
 
-![Untitled (6)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/660add3b-31d6-4a19-803a-6b95eeb78c50)
 
 <div dir="rtl">
 نمودار کلاس:
+![Untitled (6)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/d2a47b51-b7fa-43d0-9c0a-6ec56e633028)
 
 
 
@@ -113,5 +111,5 @@
 
 </div>
 
-![Untitled (10)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/7e69f3a3-9e9f-45c0-afe4-9807f2a7d356)
+![Untitled (10)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/359b9e26-ae20-4aff-8525-827cee38121e)
 
