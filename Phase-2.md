@@ -83,13 +83,15 @@
 
 <div dir="rtl">**امتیازی
 ورود به سازمان:
-یکی از چالش های سازمان ها 
+یکی از چالش های سازمان ها آشنایی فرد استخدام شده به فرآیند ها و سیستم ها و دستورالعمل های سامانه میباشد لذا ماناتال این امکان را نیدهد تا افراد در هنگام آن بوردینگ در سازمان تجربه بهتری داشته باشند.
+
 
 نمودار مورد کاربرد:
 
 
 
 </div>
+
 ![Untitled (7)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/979afeb9-a624-4891-ae7f-f6fffcfa1f6f)
 
 <div dir="rtl">
@@ -99,6 +101,7 @@
 
 
 </div>
+
 ![Untitled (6)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/660add3b-31d6-4a19-803a-6b95eeb78c50)
 
 <div dir="rtl">
@@ -109,5 +112,6 @@
 
 
 </div>
+
 ![Untitled (10)](https://github.com/09170410566/3rdGroupRepository/assets/150570468/7e69f3a3-9e9f-45c0-afe4-9807f2a7d356)
 
