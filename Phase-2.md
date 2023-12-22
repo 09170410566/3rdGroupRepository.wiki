@@ -64,7 +64,7 @@
 <div dir="rtl">
 نمودار کلاس رد کارجو: </div>
 
-![ATM System Class Diagrams](https://github.com/09170410566/3rdGroupRepository/assets/75211858/02b3c727-bb20-4107-bfc4-ed6522cfb9fb)
+![ATM System Class Diagrams (3)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/e19f2352-9720-4400-9677-ed2f4a32040a)
 
 <div dir="rtl">
 نمودار فعالیت بررسی روند افزودن شغل و جذب نیرو: </div>
@@ -79,7 +79,7 @@
 <div dir="rtl">
 نمودار کلاس بررسی روند افزودن شغل و جذب نیرو: </div>
 
-![ATM System Class Diagrams (2)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/fd56ce3d-ee25-48c7-b438-aecd796df73f)
+![ATM System Class Diagrams (4)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/ebc59844-9a88-4d9b-807d-c147e16717d7)
 
 <div dir="rtl">**امتیازی
 ورود به سازمان:
