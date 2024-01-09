@@ -262,5 +262,7 @@
 
 لینک فیگما:
 https://www.figma.com/proto/VGLUeLdxlU3UmdRUdiP5NT/Phase-3?type=design&node-id=22-225&t=gnmW0hdLXA1zlIDF-1&scaling=min-zoom&page-id=8%3A5&starting-point-node-id=22%3A225&show-proto-sidebar=1&mode=design
+https://www.figma.com/proto/VGLUeLdxlU3UmdRUdiP5NT/Phase-3?type=design&node-id=109-162&t=P4QMfKvtNdNMkKnn-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=101%3A41&mode=design
+https://www.figma.com/file/VGLUeLdxlU3UmdRUdiP5NT/Phase-3?type=design&mode=design&t=a1dzH5Bs111VNbf3-1
 
 با توجه به محدودیت ویکی در اپلود تصاویر، بخش دوم گزارش در صفحه جدید با نام Phase3_1 قرار داده شده است.
