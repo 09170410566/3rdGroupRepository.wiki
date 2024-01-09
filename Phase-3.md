@@ -83,7 +83,8 @@
 
 **صفحه تماس با ما و درباره ما:**
 در این پروژه سعی کرده‌ایم که به جزئیات نیز توجه کرده و فراتر از فرآیندهای اصلی سامانه، موارد دیگری نیز از جمله این دو صفحه طراحی و ایجاد گردند که از طریق منوی بالای سایت می‌توان به این دو صفحه دسترسی داشت. در صفحه درباره ما توضیحاتی درباره اینجاب و قابلیت‌های اصلی آن داده شده است. در بخش تماس با ما نیز کاربران می‌توانند از طریق راه ارتباطی تعبیه شده، پیام خود را ارسال نمایند.
-
+![Screenshot (643)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/2992930a-1398-4828-86b3-d80a69364b89)
+![Screenshot (644)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/504bc0d3-85c6-4c02-b023-505450938441)
 **سرچ پیشرفته**
 سرچ پیشرفته رزومه‌ها در سامانه‌های منابع انسانی (HRIS) یک قابلیت مهم است که به شرکت ها کمک می کند تا رزومه های کارجویان را با دقت بیشتری جستجو و تحلیل کنند. در ادامه توضیحاتی درباره این موضوع آورده شده است:
 
@@ -96,5 +97,26 @@
 **ثبت شغل:**
 در این بخش، تمام فرآیندهای و فیلدهای مورد نیاز برای ثبت شغل طراحی شده است. این بخش تقریباً منطبق بر نمودار UML آن می‌باشد که در بخش قبل طراحی شد. این فرآیند شامل 5 بخش اصلی می‌باشد: 1_ایجاد شغل جدید 2_فرم درخواست 3_مراحل استخدام 4_اعضای تیم 5_انتشار شغل  
 ابتدا در بخش اول اطلاعات اصلی شغل و شرح آن وارد می‌شود. در بخش فرم درخواست، می‌توان فرم‌درخواست شغل را شخصی‌سازی کرد. همچنین در این بخش، امکان افزودن و طراحی کارت ارزیابی ایجاد شده است. بدین منظور امکان افرودن 5 نوع سوال ارزیابی ایجاد شده است. با ذخیره این کارت‌ها در این بخش، کارجو در صورت نداشتن شرایط لازم بلافاصله رد خواهد شد. در ادامه می‌توان مراحل استخدام را شخصی سازی کرد. در بخش اعضای تیم، می‌توان اعضا به همراه دسترسی به گروه شغلی را تعیین کرد. با نگهداشتن موس بر روی علامت تعبیه شده، می‌توان دسترسی افراد را مشاهده کرد. در صفحه انتشار شغل نیز می‌توان وضعیت انتشار شغل را تعیین نمود و همچنین با توجه به امکان یکپارچه‌سازی سامانه با سایز ابزارها، از این بخش شغل را در سایت‌ها و پلتفرم‌های مختلغی منتشر کرد.
+
+![Screenshot (642)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/8f4ab037-c7ee-496f-baf2-7fa73c472039)
+![Screenshot (645)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/d564ae42-c12a-4048-814e-70b397001c1e)
+![Screenshot (646)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/860871d0-5774-47e5-8035-da298dab49d9)
+![Screenshot (647)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/c95ff721-f615-47a0-928a-d255c239f5ea)
+![Screenshot (648)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/8937b1d8-402c-4279-8311-c72acab387c7)
+![Screenshot (649)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/5f9e8d73-54df-43f9-9743-91f03daa9d9a)
+![Screenshot (650)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/83203189-c151-4e6e-be33-d5c495fbc15b)
+![Screenshot (651)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/42db8020-eed6-4763-a8f1-fd7edf6b67c8)
+![Screenshot (652)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/ef0d155a-2a7f-478e-9328-404ad41406e8)
+![Screenshot (653)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/563b60d6-74ed-4e32-8a59-7f330ac8101d)
+![Screenshot (654)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/1a4ed8be-7010-42ee-8c1f-4d431d470cf2)
+![Screenshot (655)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/25b3d6d4-7d97-44a5-91a4-52a7d76674f3)
+![Screenshot (656)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/d3056d22-4123-427a-bd6c-e79a224a2b83)
+![Screenshot (657)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/bc8a642a-b574-4934-92c9-5945e953789f)
+![Screenshot (658)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/3bf3ff28-e3bd-40fb-a7d8-f87233fd5b84)
+![Screenshot (659)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/9efe3e9a-4471-49ca-8445-90cd7afb33b9)
+![Screenshot (660)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/f954caf6-1e5b-4b28-b5ce-af44610f7448)
+![Screenshot (661)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/713c06b9-7254-405f-8c1c-9e293a92ad9f)
+![Uploading Screenshot (662).png…]()
+
 
 https://www.figma.com/proto/VGLUeLdxlU3UmdRUdiP5NT/Phase-3?type=design&node-id=22-225&t=gnmW0hdLXA1zlIDF-1&scaling=min-zoom&page-id=8%3A5&starting-point-node-id=22%3A225&show-proto-sidebar=1&mode=design
