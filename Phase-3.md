@@ -83,6 +83,63 @@
 ![Screenshot (687)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/040caf2d-4128-4086-8f08-8cfa40003d5c)
 ![Screenshot (688)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/66518d65-7677-4bba-b960-16d7f6f77e75)
 
+ورود کارجویی که ثبت‌نام کرده است:
+![Screenshot (689)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/290ed034-fdf2-4c0b-aea9-e09af5ffc124)
+![Screenshot (690)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/25d5a935-feaf-438c-9fb7-1627a829e012)
+
+پنل کارجو:
+![Screenshot (691)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/bc5e1966-9d72-4837-8a82-de3148aaafd2)
+ 
+ویرایش اطلاعات کارجو:
+![Screenshot (692)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/a4ce0446-7d37-47f7-a465-e6c5b4a4fb21)
+![Screenshot (693)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/c122df5c-6684-48bd-a354-9d1f8d681239)
+![Screenshot (694)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/7b391592-76e9-4bb3-9c45-aa380a19b8f4)
+![Screenshot (695)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/c1701376-6448-4422-87f6-510c794b511a)
+![Screenshot (708)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/9ee92756-1a41-4200-914f-b675206920d1)
+![Screenshot (709)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/dd4793e8-9cb9-42b2-88c9-a301b234f166)
+![Screenshot (710)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/f3815cec-3362-4e06-83bf-bd6be7f1dce6)
+![Screenshot (711)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/fbdaebd5-591a-4da2-8235-17f8f30ecec0)
+
+پیام‌های کارجو:
+![Screenshot (712)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/db7a1ae7-d1f1-4db0-88bf-47517b3c2277)
+![Screenshot (713)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/e600507d-ef8d-4445-a058-eae5a9f34929)
+![Screenshot (714)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/697897e3-19a6-41a8-b141-12776439937e)
+![Screenshot (715)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/ca169a70-9b84-465a-8eee-32f7fcd698e0)
+![Screenshot (716)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/2ea359cf-6532-462f-bb73-a94bf42e6e31)
+![Screenshot (717)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/f8753ecb-0c88-4351-bd27-446f24566c8a)
+![Screenshot (718)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/940daa69-ea01-48c7-b8da-171c1737914a)
+
+تنظیم زمان مصاحبه:
+![Screenshot (719)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/19e0eabd-4ff3-4661-b9af-92f6b9e35056)
+![Screenshot (720)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/c17f5699-5daa-4c3e-931e-592555b6182f)
+![Screenshot (721)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/5ea454a2-1c82-4d57-a5c2-2ee9e8865bfb)
+![Screenshot (722)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/4bc95992-fd5f-40ca-83f6-467c89cfa430)
+![Screenshot (723)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/8870f4af-844b-4d4a-8006-aa83f20883d2)
+![Screenshot (724)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/7c6132ff-db01-4592-bb1f-94848ada4f36)
+![Screenshot (725)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/509a3a37-c733-4677-a657-9d2c333b8fe8)
+![Screenshot (726)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/cc8ce355-8858-4644-9001-2c7e7bc15dae)
+![Screenshot (727)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/63a64a4d-53d9-42b8-bf8e-be262fcab06b)
+![Screenshot (728)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/7654b9b3-936d-4b08-9062-788695cc1fbb)
+![Screenshot (729)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/2a62a028-2a61-4095-abff-00ec93f08059)
+![Screenshot (730)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/ba62f22d-2971-4484-b07d-ed376d230d1e)
+
+
+
+**تست شخصیتی اینجاب:**
+برگزاری آزمون های شخصیت شناسی یا مهارتی در سامانه منابع انسانی قبل از استخدام، یک روش متداول برای ارزیابی و انتخاب کاندیداها است. این آزمون‌ها به کمک سامانه منابع انسانی (HRIS) می‌توانند به صورت آنلاین و در قالب یک پلتفرم الکترونیکی برگزار شوند.
+برگزاری آزمون های شخصیت شناسی یا مهارتی در سامانه منابع انسانی، به مدیر منابع انسانی کمک می‌کند تا فرآیند انتخاب و استخدام را بهبود بخشد و کاندیداهای مناسب تر را انتخاب کند. همچنین، این روش می‌تواند زمان و هزینه های مربوط به برگزاری آزمون ها را کاهش دهد و فرآیند را بهبود بخشد. ما در سامانه اینجاب این قابلیت را فراهم کرده‌ایم تا کارجوها بتوانند این تست را در سامانه انجام دهند و نتیجه آن را دریافت کنند.
+
+![Screenshot (696)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/5a3b5ddb-9def-48c1-8892-5eda0562b608)
+![Screenshot (697)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/c25fd553-0df0-4981-8c87-2903d4a349c8)
+![Screenshot (698)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/66a43ad5-861a-4c66-b12e-515f3caa321f)
+![Screenshot (699)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/d2ec1b6f-70bc-4b02-9217-f9c1ef117365)
+![Screenshot (700)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/cee330f2-54b0-44d8-85b3-c2ebc6066e2c)
+![Screenshot (701)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/6c1d4a5b-b38a-4d9d-b565-812d9744e086)
+![Screenshot (702)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/3fcf1982-061c-4bcc-ac87-5d17e045c7ff)
+![Screenshot (703)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/5a6c90d1-05db-4c08-978a-ecccb3438ac3)
+![Screenshot (704)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/29e5ff43-ab82-4583-97b6-98d261b9360d)
+![Screenshot (705)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/eedadf0c-c6bc-4ec2-a489-e1f6374fdc35)
+![Screenshot (705)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/b2b40ed9-051b-45c3-9fcd-07d2a078a43b)
 
 **منابع انسانی:**
 برای ایجاد آگهی در واحد منابع انسانی، مراحل زیر را دنبال شده است:
@@ -112,6 +169,50 @@
 5. دسترسی به اطلاعات: پس از وارد کردن اطلاعات، مدیران می‌توانند به صورت آنلاین به پایگاه داده دسترسی پیدا کنند و اطلاعات مربوط به کارمندان را مشاهده کنند. سامانه منابع انسانی می‌تواند قابلیت های دسترسی و نمایش اطلاعات را براساس سطح دسترسی مدیران تنظیم کند.
 6. تجزیه و تحلیل اطلاعات: پایگاه داده متمرکز از کارمندان به مدیران کمک می‌کند تا اطلاعات را تجزیه و تحلیل کنند. این شامل گزارش های مربوط به تعداد کارمندان، سوابق شغلی، مهارت ها و غیره است. این گزارش ها می‌توانند به مدیران در اتخاذ تصمیمات استراتژیک درباره منابع انسانی کمک کنند.
 ایجاد یک پایگاه داده متمرکز از کارمندان در سامانه منابع انسانی، به مدیران کمک می‌کند تا اطلاعات مربوط به کارمندان را بهبود بخشند و فرآیند مدیریت منابع انسانی را ساده تر و کارآمدتر کنند. همچنین، این روش می‌تواند دسترسی سریع و آسان به اطلاعات را فراهم کند و از تکرار و اشتباهات در وارد کردن اطلاعات جلوگیری کند.
+بخش مدیر منابع انسانی:
+![Screenshot (731)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/3ac888c5-bfaf-425a-a9ce-2ed6542f8969)
+![Screenshot (732)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/1ec6e09b-25c4-4ffc-8e91-b29f166ba1f4)
+![Screenshot (733)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/791e9c74-ccdc-4583-89c7-eb9fd566aa16)
+![Screenshot (734)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/f5d0f960-0855-476c-8c2b-9fdd5aba72b8)
+
+بایگانی:
+![Screenshot (735)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/3777c98c-31bb-4a45-9ddf-e19ef2bc6b12)
+![Screenshot (736)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/65dfe3bf-867f-43af-a662-51c87ea1f81d)
+
+پیام‌ها:
+![Screenshot (737)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/655154e1-a977-4ef8-a696-e6659b473a66)
+![Screenshot (738)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/91039607-d9ed-4d0d-95ac-071780d694df)
+![Screenshot (739)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/a4a7465e-f7bc-4b85-b583-8a4714d55c59)
+![Screenshot (740)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/0ab3d074-b232-4337-a4db-424dd384261b)
+
+**سرچ پیشرفته**
+سرچ پیشرفته رزومه‌ها در سامانه‌های منابع انسانی (HRIS) یک قابلیت مهم است که به شرکت ها کمک می کند تا رزومه های کارجویان را با دقت بیشتری جستجو و تحلیل کنند. در ادامه توضیحاتی درباره این موضوع آورده شده است:
+
+1. فیلتر براساس مهارت‌ها: سامانه HRIS باید قابلیت فیلتر کردن رزومه‌ها براساس مهارت‌های مورد نیاز شغل را داشته باشد. به عنوان مثال، شرکت می‌تواند بر اساس زبان‌های برنامه نویسی، تجربه کار با نرم افزارهای خاص و مهارت‌های فنی دیگر، رزومه‌ها را فیلتر کند و فقط کارجویانی را که مهارت‌های مورد نظر را دارند، نمایش دهد.
+
+2. جستجوی پیشرفته: سامانه HRIS باید قابلیت جستجوی پیشرفته رزومه‎‎‌ها را داشته باشد. لذا این قابلیت برای سامانه اینجاب تعریف شده است. این شامل قابلیت جستجو براساس گروه شغلی، استان محل زندگی و تحصیلات است. به این ترتیب، شرکت می‌تواند رزومه‌های کارجویان را بر اساس معیارهای خاص جستجو کرده و نتایج دقیق‌تری را دریافت کند.
+
+سرچ پیشرفته رزومه‌ها در سامانه HRIS به ما کمک می‌کند تا رزومه‌های کارجویان را با دقت بیشتری مورد بررسی قرار دهیم و بهترین انتخاب را برای شغل مورد نظر انجام دهیم. همچنین، این قابلیت می‌تواند زمان و هزینه‌های مربوط به جستجوی کارجویان را کاهش داده و فرآیند استخدام را سریع‌تر و کارآمدتر کند.
+
+![Screenshot (741)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/d2ef3b11-2c32-4c15-8566-22e1b97e7e45)
+![Screenshot (742)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/67f5812d-acb5-4b1a-828b-ec350a9c88e3)
+![Screenshot (744)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/b6c6a401-9756-4585-93e6-c17125a2a327)
+![Screenshot (745)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/b748f7f3-6774-4ae5-aeae-1da2cb225ad1)
+![Screenshot (743)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/17078c61-4bef-49ac-aa41-5a519d1abedf)
+
+کانبان و افزودن کارت ارزیابی:
+![Screenshot (744)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/54d17248-ebe9-4bb6-b2bf-aeaa7246b110)
+![Screenshot (745)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/ed1a71ec-2451-4ad6-8435-1662ac1e6754)
+![Screenshot (746)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/6ea8b5de-4275-46b7-a05f-50c5f2991c82)
+![Screenshot (747)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/9442b405-d321-428f-b7e7-362f7cbd8b40)
+![Screenshot (748)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/8311cbe0-aabd-4b68-ac82-c11e82cc63ae)
+![Screenshot (749)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/315a21c3-cdfe-4d40-b99c-cc6741b104c7)
+![Screenshot (750)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/b7a480ea-3fde-4f89-aebe-c444dce72c22)
+![Screenshot (751)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/ff834c60-9088-4030-a6e8-a174231d360e)
+![Screenshot (752)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/548856b2-e9f5-48df-ad16-50abaf911048)
+![Screenshot (753)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/5408210a-ff3d-49a7-9ab2-7f755b009d6f)
+![Screenshot (754)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/52282c7e-a5e1-49cc-b14d-2d85132b932c)
+
 
 **فرآیند ورود به سازمان (یا on-boarding)**
 فرآیند ورود به سازمان (یا on-boarding) به معنای فرآیندی است که در آن یک کارمند جدید به سازمان متصل می‌شود و با فرهنگ، ساختار و فرآیندهای سازمانی آشنا می‌شود. این فرآیند معمولاً شامل مراحل زیر است:
@@ -127,22 +228,12 @@
 - مدیریت حقوق و دستمزد: سیستم منابع انسانی می‌تواند قابلیت‌های مدیریت حقوق و دستمزد را فراهم کند. این شامل ثبت و مدیریت حقوق و دستمزد کارمندان، محاسبه مالیات و بیمه و گزارشگیری مربوط به حقوق و دستمزد است.
 سیستم منابع انسانی با فراهم کردن این قابلیت‌ها، به سازمان‌ها کمک می‌کند تا فرآیند ورود به سازمان را بهبود دهند، آموزش و توسعه کارمندان را تسهیل کنند، عملکرد کارمندان را ارزیابی کنند و مدیریت حقوق و دستمزد را ساده‌تر کنند. این موارد در طراحی داستان‌های کاربری در نظر گرفته شده و توضیحی دقیق از فرآیندهای این بخش می‌باشد.
 
-**آزمون شخصیت‌شناسی**
-برگزاری آزمون های شخصیت شناسی یا مهارتی در سامانه منابع انسانی قبل از استخدام، یک روش متداول برای ارزیابی و انتخاب کاندیداها است. این آزمون‌ها به کمک سامانه منابع انسانی (HRIS) می‌توانند به صورت آنلاین و در قالب یک پلتفرم الکترونیکی برگزار شوند.
-برگزاری آزمون های شخصیت شناسی یا مهارتی در سامانه منابع انسانی، به مدیر منابع انسانی کمک می‌کند تا فرآیند انتخاب و استخدام را بهبود بخشد و کاندیداهای مناسب تر را انتخاب کند. همچنین، این روش می‌تواند زمان و هزینه های مربوط به برگزاری آزمون ها را کاهش دهد و فرآیند را بهبود بخشد. ما در سامانه اینجاب این قابلیت را فراهم کرده‌ایم تا کارجوها بتوانند این تست را در سامانه انجام دهند و نتیجه آن را دریافت کنند.
 
 **صفحه تماس با ما و درباره ما:**
 در این پروژه سعی کرده‌ایم که به جزئیات نیز توجه کرده و فراتر از فرآیندهای اصلی سامانه، موارد دیگری نیز از جمله این دو صفحه طراحی و ایجاد گردند که از طریق منوی بالای سایت می‌توان به این دو صفحه دسترسی داشت. در صفحه درباره ما توضیحاتی درباره اینجاب و قابلیت‌های اصلی آن داده شده است. در بخش تماس با ما نیز کاربران می‌توانند از طریق راه ارتباطی تعبیه شده، پیام خود را ارسال نمایند.
 ![Screenshot (643)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/2992930a-1398-4828-86b3-d80a69364b89)
 ![Screenshot (644)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/504bc0d3-85c6-4c02-b023-505450938441)
-**سرچ پیشرفته**
-سرچ پیشرفته رزومه‌ها در سامانه‌های منابع انسانی (HRIS) یک قابلیت مهم است که به شرکت ها کمک می کند تا رزومه های کارجویان را با دقت بیشتری جستجو و تحلیل کنند. در ادامه توضیحاتی درباره این موضوع آورده شده است:
 
-1. فیلتر براساس مهارت‌ها: سامانه HRIS باید قابلیت فیلتر کردن رزومه‌ها براساس مهارت‌های مورد نیاز شغل را داشته باشد. به عنوان مثال، شرکت می‌تواند بر اساس زبان‌های برنامه نویسی، تجربه کار با نرم افزارهای خاص و مهارت‌های فنی دیگر، رزومه‌ها را فیلتر کند و فقط کارجویانی را که مهارت‌های مورد نظر را دارند، نمایش دهد.
-
-2. جستجوی پیشرفته: سامانه HRIS باید قابلیت جستجوی پیشرفته رزومه‎‎‌ها را داشته باشد. لذا این قابلیت برای سامانه اینجاب تعریف شده است. این شامل قابلیت جستجو براساس گروه شغلی، استان محل زندگی و تحصیلات است. به این ترتیب، شرکت می‌تواند رزومه‌های کارجویان را بر اساس معیارهای خاص جستجو کرده و نتایج دقیق‌تری را دریافت کند.
-
-سرچ پیشرفته رزومه‌ها در سامانه HRIS به ما کمک می‌کند تا رزومه‌های کارجویان را با دقت بیشتری مورد بررسی قرار دهیم و بهترین انتخاب را برای شغل مورد نظر انجام دهیم. همچنین، این قابلیت می‌تواند زمان و هزینه‌های مربوط به جستجوی کارجویان را کاهش داده و فرآیند استخدام را سریع‌تر و کارآمدتر کند.
 
 **ثبت شغل:**
 در این بخش، تمام فرآیندهای و فیلدهای مورد نیاز برای ثبت شغل طراحی شده است. این بخش تقریباً منطبق بر نمودار UML آن می‌باشد که در بخش قبل طراحی شد. این فرآیند شامل 5 بخش اصلی می‌باشد: 1_ایجاد شغل جدید 2_فرم درخواست 3_مراحل استخدام 4_اعضای تیم 5_انتشار شغل  
