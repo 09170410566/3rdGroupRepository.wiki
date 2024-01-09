@@ -49,6 +49,7 @@
 ۴۵-درخواست جذب نیرو
 ۴۶-صفحه ورود به سامانه
 ۴۷-صفحه دوره‌های آموزشی
+۴۸-انصراف
 
 با استفاده از Tagهای Low_Load، Moderate_Load و High_Load به آن‌ها وزن مناسب داده و توضیحات آن‌ها در هر تسک نوشته شد، پس از تقسیم‌بندی و اساین شدن تسک‌ها به اعضای تیم، صحات با جزئیات مناسب طراحی شدند که بدین منظور **176 صفحه** طراحی شد. پس از طراحی صفحات با استفاده از ابزار Figma، پروتوتایپ‌ سامانه اینجاب ترسیم شد.
 
@@ -122,8 +123,6 @@
 ![Screenshot (728)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/7654b9b3-936d-4b08-9062-788695cc1fbb)
 ![Screenshot (729)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/2a62a028-2a61-4095-abff-00ec93f08059)
 ![Screenshot (730)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/ba62f22d-2971-4484-b07d-ed376d230d1e)
-
-
 
 **تست شخصیتی اینجاب:**
 برگزاری آزمون های شخصیت شناسی یا مهارتی در سامانه منابع انسانی قبل از استخدام، یک روش متداول برای ارزیابی و انتخاب کاندیداها است. این آزمون‌ها به کمک سامانه منابع انسانی (HRIS) می‌توانند به صورت آنلاین و در قالب یک پلتفرم الکترونیکی برگزار شوند.
@@ -212,6 +211,23 @@
 ![Screenshot (752)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/548856b2-e9f5-48df-ad16-50abaf911048)
 ![Screenshot (753)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/5408210a-ff3d-49a7-9ab2-7f755b009d6f)
 ![Screenshot (754)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/52282c7e-a5e1-49cc-b14d-2d85132b932c)
+
+آگهی شغلی:
+![Screenshot (755)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/e91d4819-11a7-437d-89ee-f33d0fcb8845)
+![Screenshot (756)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/870a68aa-f574-44e3-819e-0a024ae10d69)
+![Screenshot (757)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/1c915cb5-8301-408d-ada4-36f83294f49f)
+![Screenshot (758)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/96db3328-189d-4f9e-b24b-06fae034f439)
+
+دپارتمان:
+![Screenshot (759)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/0a654a8d-ab33-43eb-abdc-c25fcee35ddb)
+
+زمان مصاحبه:
+![Screenshot (760)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/36d55aca-04e7-4c53-82b8-6a50d5b2efe5)
+
+انصراف:
+![Screenshot (761)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/8f2bf0c5-4300-465f-8c95-717af7a78bb1)
+![Screenshot (762)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/6bf62dc5-6629-4bfc-a136-214b4c80aab1)
+![Screenshot (763)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/66fc1f30-46c1-41b4-83df-76bfe82b370f)
 
 
 **فرآیند ورود به سازمان (یا on-boarding)**
