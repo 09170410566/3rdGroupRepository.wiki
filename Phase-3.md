@@ -245,6 +245,28 @@
 سیستم منابع انسانی با فراهم کردن این قابلیت‌ها، به سازمان‌ها کمک می‌کند تا فرآیند ورود به سازمان را بهبود دهند، آموزش و توسعه کارمندان را تسهیل کنند، عملکرد کارمندان را ارزیابی کنند و مدیریت حقوق و دستمزد را ساده‌تر کنند. این موارد در طراحی داستان‌های کاربری در نظر گرفته شده و توضیحی دقیق از فرآیندهای این بخش می‌باشد.
 
 ![Screenshot (767)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/0ddf18ed-10ae-4eb3-94bd-5efcbae84cb4)
+![Screenshot (768)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/18cc99e1-a947-4d26-a0a5-721c13a5cde0)
+![Screenshot (769)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/a818bf9a-9a9c-4cb5-9780-666b882af851)
+![Screenshot (770)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/a8fc3ce1-a9f2-4e5e-ab05-3dcb41a38d1a)
+![Screenshot (771)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/91deb390-70fe-497c-bba9-006b052996a5)
+![Screenshot (772)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/ff3ee7a2-38d2-441f-9d38-54ccd81daa51)
+![Screenshot (773)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/6649086c-6faf-476a-b3de-8a726eb9a59d)
+![Screenshot (774)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/3deba372-20d1-440f-b875-759406c1e564)
+![Screenshot (775)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/170c0da1-83b2-4029-910f-8f7c37df12b0)
+![Screenshot (776)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/59e2f16e-0ce7-45c0-a048-b3729170bb38)
+![Screenshot (777)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/27c84595-a029-4fd1-ae4b-c2cff1df23b3)
+![Screenshot (778)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/c26df016-0c82-42c8-b087-bf3ae0862108)
+![Screenshot (779)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/668bf002-707b-4540-bdc1-175e8afc0ccc)
+![Screenshot (780)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/4ff68e30-e658-4be5-b547-f946fd76e943)
+![Screenshot (781)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/906a0c58-303e-43c0-8f09-785364787a31)
+![Screenshot (782)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/981948b5-edaa-4feb-ab32-2146a4f098de)
+![Screenshot (783)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/9e7bf379-9789-42d8-9f0c-e8c8b148bd4b)
+![Screenshot (784)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/bdee692a-2309-42e3-8fff-c4e1d9aecd8c)
+![Screenshot (785)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/940720a7-713a-4692-99e4-bb3c3312f883)
+![Screenshot (786)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/8bc20500-a897-41ce-8042-7e5d644f7e1a)
+![Screenshot (787)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/20d6928a-1cf2-4a3a-a057-ec1d50828c2c)
+![Screenshot (788)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/caca8a6d-c234-4763-baa7-db51b08a8daf)
+![Screenshot (789)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/adf0cda7-2268-466d-accf-78dc1569b71f)
 
 
 **صفحه تماس با ما و درباره ما:**
@@ -282,4 +304,13 @@ https://www.figma.com/proto/VGLUeLdxlU3UmdRUdiP5NT/Phase-3?type=design&node-id=2
 https://www.figma.com/proto/VGLUeLdxlU3UmdRUdiP5NT/Phase-3?type=design&node-id=109-162&t=P4QMfKvtNdNMkKnn-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=101%3A41&mode=design
 https://www.figma.com/file/VGLUeLdxlU3UmdRUdiP5NT/Phase-3?type=design&mode=design&t=a1dzH5Bs111VNbf3-1
 
-با توجه به محدودیت ویکی در اپلود تصاویر، بخش دوم گزارش در صفحه جدید با نام Phase3_1 قرار داده شده است.
+اسکرین‌شات‌ها:
+![Screenshot (568)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/40c18576-dee7-4301-ad14-977e17b1563d)
+![Screenshot (583)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/9b835e4c-c0dd-459f-b369-268cb97bc198)
+![Screenshot (584)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/d0802283-e6c0-4569-a138-79711a42dc83)
+![Screenshot (589)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/77c280e2-6458-4ae9-b69d-feabb87f1a9d)
+![Screenshot (594)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/14260141-f3ee-41bf-b828-f2bc5bc367c6)
+![Screenshot (595)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/ad387286-9bdb-4085-b16a-f414b5e1d3d6)
+![Screenshot (597)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/db390bfd-b06c-414f-a2b5-df197907ef4b)
+![Screenshot (663)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/19ec96a3-7ed4-4159-b764-6337abd00fe7)
+![Screenshot (664)](https://github.com/09170410566/3rdGroupRepository/assets/75211858/607dcca2-f010-48a0-85ab-96957489c01f)
